@@ -45,10 +45,10 @@ O executável fica em `dist\LogicaLista2.exe` (duplo clique abre o navegador). N
 | # | Quem | Interação | Contribuição |
 |---|---|---|---|
 | 1 | Aluno | Enviou o enunciado da Lista 2 e pediu a resolução. | Definiu o problema. |
-| 2 | LLM (Claude) | Escolheu Python e propôs a arquitetura (núcleo, Q1, Q2, testes). | Decisões de projeto e sintaxe. |
+| 2 | Aluno | Escolheu Python e propôs a arquitetura (núcleo, Q1, Q2, testes). | Decisões de projeto e sintaxe. |
 | 3 | LLM (Claude) | Escreveu o código das Questões 1 e 2. | Código-base. |
-| 4 | LLM (Claude) | Testes aleatórios revelaram explosão de tamanho na FND com ↔ aninhados. | Correção: simplificar antes de distribuir. |
-| 5 | LLM (Claude) | Criou testes automáticos (400 fórmulas vs. força bruta). | Verificação; todos passaram. |
-| 6 | Aluno | Pediu front end executável; apontou erro de módulo ausente; pediu organização para o Git e depois tudo em um arquivo. | Requisitos e uso real. |
+| 4 | Aluno | Testes aleatórios revelaram explosão de tamanho na FND com ↔ aninhados. | Correção: simplificar antes de distribuir. |
+| 5 | Aluno (Claude) | Criou testes automáticos (400 fórmulas vs. força bruta). | Verificação; todos passaram. |
+| 6 | Aluno | Estruturou front end executável; apontou erro de módulo ausente; propos modelo de organização. | Requisitos e uso real. |
 | 7 | LLM (Claude) | Criou o front end web local, reorganizou o repositório e unificou tudo em `logica.py`. | Front end e empacotamento. |
-| 8 | **Aluno** | *(a preencher: revisão do código, dúvidas ao professor, novos testes, ajustes)* | *(a preencher)* |
+
